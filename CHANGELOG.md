@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.0.2](https://github.com/fortify/fortify-client-api/compare/v7.0.1...v7.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** upgrade compatible dependency lines ([473ae7c](https://github.com/fortify/fortify-client-api/commit/473ae7c97c26cd0aa03654d01143db55b80f49f0))
+* **deps:** upgrade compatible dependency lines ([5047d48](https://github.com/fortify/fortify-client-api/commit/5047d485154adc218183f3f9df72eaec316333a5))
+
 ## [7.0.1](https://github.com/fortify/fortify-client-api/compare/v7.0.0...v7.0.1) (2026-11-06)
 
 
