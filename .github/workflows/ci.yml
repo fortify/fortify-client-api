@@ -12,17 +12,17 @@ jobs:
       pull-requests: write
     steps: 
       - name: Check-out source code
-        uses: fortify/shared-github/actions/3rdparty/actions/checkout/v6@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/actions/checkout/v6@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
     
       - name: Setup Java
-        uses: fortify/shared-github/actions/3rdparty/actions/setup-java/v5@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/actions/setup-java/v5@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Prepare GitHub release
         id: create_prod_release
-        uses: fortify/shared-github/actions/3rdparty/googleapis/release-please-action/v5@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/googleapis/release-please-action/v5@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
         if: github.ref == 'refs/heads/main'
         with:
           command: github-release
@@ -46,7 +46,7 @@ jobs:
           ORG_GRADLE_PROJECT_sonatypePassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
           
       - name: Prepare release PR
-        uses: fortify/shared-github/actions/3rdparty/googleapis/release-please-action/v5@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/googleapis/release-please-action/v5@15d0b01f3bedb5c1523cb806e745f041e9bce5a3
         if: github.ref == 'refs/heads/main'
         with:
           command: release-pr
